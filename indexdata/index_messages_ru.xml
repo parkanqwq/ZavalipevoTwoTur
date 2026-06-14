@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<krpano>
+
+<!-- ************************ -->
+<!--         Messages         -->
+<!-- ************************ -->
+
+  <data name="ru_project_title"><![CDATA[Zavalipievo]]></data>
+  <data name="ru_project_author_name"><![CDATA[Soldatova Alexandra]]></data>
+  <data name="ru_project_author_url"><![CDATA[http://soldatova-alex-photo.ru]]></data>
+
+
+  <data name="ru_panogroup67_title"><![CDATA[Дом 1]]></data>
+
+  <data name="ru_pano50_title"><![CDATA[Площадка перед 1 домом]]></data>
+  <data name="ru_pano10_title"><![CDATA[Дом 1]]></data>
+  <data name="ru_pano11_title"><![CDATA[Дом 1. Прихожая]]></data>
+  <data name="ru_pano12_title"><![CDATA[Дом 1. Малая спальня]]></data>
+  <data name="ru_pano13_title"><![CDATA[Дом 1.  Санузел]]></data>
+  <data name="ru_pano14_title"><![CDATA[Дом 1. Предбанник]]></data>
+  <data name="ru_pano15_title"><![CDATA[Дом 1.  Баня]]></data>
+  <data name="ru_pano16_title"><![CDATA[Дом 1. Гостиная]]></data>
+  <data name="ru_pano17_title"><![CDATA[Дом 1. Мастер спальня]]></data>
+  <data name="ru_pano18_title"><![CDATA[Дом 1. Терраса]]></data>
+  <data name="ru_pano1771_title"><![CDATA[дом 1 чан]]></data>
+  <data name="ru_pano19_title"><![CDATA[Между 1 и 2 домом]]></data>
+
+  <data name="ru_panogroup77_title"><![CDATA[Дом 2]]></data>
+
+  <data name="ru_pano21_title"><![CDATA[Дом 2. Прихожая]]></data>
+  <data name="ru_pano22_title"><![CDATA[Дом 2. Коридор]]></data>
+  <data name="ru_pano23_title"><![CDATA[Дом 2. Гостиная]]></data>
+  <data name="ru_pano24_title"><![CDATA[Дом 2. Мастер спальня]]></data>
+  <data name="ru_pano25_title"><![CDATA[Дом 2. Предбанник]]></data>
+  <data name="ru_pano26_title"><![CDATA[Дом 2. Баня]]></data>
+  <data name="ru_pano27_title"><![CDATA[Дом 2. Малая спальня]]></data>
+  <data name="ru_pano28_title"><![CDATA[Дом 2. Санузел]]></data>
+  <data name="ru_pano29_title"><![CDATA[Дом 2. Терраса]]></data>
+  <data name="ru_pano1772_title"><![CDATA[дом 2 чан]]></data>
+  <data name="ru_pano20_title"><![CDATA[Дом 2]]></data>
+  <data name="ru_pano39_title"><![CDATA[Площадка перед 2 домом]]></data>
+  <data name="ru_pano4361_title"><![CDATA[Дорожка между 1 и 2 - 2]]></data>
+
+  <data name="ru_panogroup97_title"><![CDATA[Дом 3]]></data>
+
+  <data name="ru_pano41_title"><![CDATA[Дом 3. Прихожая]]></data>
+  <data name="ru_pano42_title"><![CDATA[Дом 3. Предбанник]]></data>
+  <data name="ru_pano43_title"><![CDATA[Дом 3. Баня]]></data>
+  <data name="ru_pano44_title"><![CDATA[Дом 3. Гостиная]]></data>
+  <data name="ru_pano45_title"><![CDATA[Дом 3. Мастер спальня]]></data>
+  <data name="ru_pano46_title"><![CDATA[Дом 3. Первая спальня]]></data>
+  <data name="ru_pano47_title"><![CDATA[Дом 3. Санузел]]></data>
+  <data name="ru_pano48_title"><![CDATA[Дом 3. Терраса]]></data>
+  <data name="ru_pano53_title"><![CDATA[Чан у 3 дома]]></data>
+  <data name="ru_pano4368_title"><![CDATA[Площадка перед 3 домом]]></data>
+  <data name="ru_pano40_title"><![CDATA[Дорожка между 4 и 3 домом]]></data>
+  <data name="ru_pano55_title"><![CDATA[Дорожка между 3 и 4 - 2 ]]></data>
+
+  <data name="ru_panogroup87_title"><![CDATA[Дом 4]]></data>
+
+  <data name="ru_pano31_title"><![CDATA[Дом 4. Прихожая]]></data>
+  <data name="ru_pano32_title"><![CDATA[Дом 4. Коридор]]></data>
+  <data name="ru_pano33_title"><![CDATA[Дом 4. Санузел]]></data>
+  <data name="ru_pano34_title"><![CDATA[Дом 4. Первая спальня]]></data>
+  <data name="ru_pano35_title"><![CDATA[Дом 4. Вторая спальня]]></data>
+  <data name="ru_pano36_title"><![CDATA[Дом 4. Гостиная]]></data>
+  <data name="ru_pano37_title"><![CDATA[Дом 4. Мастер спальня]]></data>
+  <data name="ru_pano38_title"><![CDATA[Дом 4. Терраса]]></data>
+  <data name="ru_pano49_title"><![CDATA[Терраса у 4 дома]]></data>
+  <data name="ru_pano30_title"><![CDATA[Площадка перед 4 домом]]></data>
+
+  <data name="ru_panogroup4513_title"><![CDATA[Дом 5]]></data>
+
+  <data name="ru_pano4507_title"><![CDATA[5 дом. Гостиная]]></data>
+  <data name="ru_pano4508_title"><![CDATA[5 дом. Санузел]]></data>
+  <data name="ru_pano4509_title"><![CDATA[5 дом. Спальня 1]]></data>
+  <data name="ru_pano4510_title"><![CDATA[5 дом. Спальня 2]]></data>
+  <data name="ru_pano4511_title"><![CDATA[5 дом. Спальня 3]]></data>
+  <data name="ru_pano4512_title"><![CDATA[5 дом. Терраса]]></data>
+  <data name="ru_pano4528_title"><![CDATA[5 дом. Прихожая]]></data>
+  <data name="ru_pano52_title"><![CDATA[Дом 5]]></data>
+  <data name="ru_pano1775_title"><![CDATA[дом 5 чан]]></data>
+  <data name="ru_pano4376_title"><![CDATA[Площадка перед 5 домом]]></data>
+
+  <data name="ru_panogroup4395_title"><![CDATA[Дом 6]]></data>
+
+  <data name="ru_pano4394_title"><![CDATA[6 дом. Прихожая]]></data>
+  <data name="ru_pano4407_title"><![CDATA[6 дом. 2 этаж]]></data>
+  <data name="ru_pano4408_title"><![CDATA[6 дом. Гостиная]]></data>
+  <data name="ru_pano4411_title"><![CDATA[6 дом. Спальня 1]]></data>
+  <data name="ru_pano4412_title"><![CDATA[6 дом. Спальня 2]]></data>
+  <data name="ru_pano1760_title"><![CDATA[Дом 6 чан]]></data>
+  <data name="ru_pano4410_title"><![CDATA[6 дом. Санузел]]></data>
+
+  <data name="ru_panogroup1788_title"><![CDATA[Дом 8]]></data>
+
+  <data name="ru_pano1762_title"><![CDATA[Дом 8 спальня]]></data>
+  <data name="ru_pano1764_title"><![CDATA[Дом 8]]></data>
+  <data name="ru_pano4435_title"><![CDATA[8 дом. Прихожая]]></data>
+  <data name="ru_pano4437_title"><![CDATA[8 дом. Спальня 1]]></data>
+  <data name="ru_pano4436_title"><![CDATA[8 дом. Санузел]]></data>
+  <data name="ru_pano4439_title"><![CDATA[8 дом. Терраса]]></data>
+  <data name="ru_pano4451_title"><![CDATA[8 дом. Гостиная]]></data>
+  <data name="ru_pano4438_title"><![CDATA[8 дом. Спальня 2]]></data>
+  <data name="ru_pano62_title"><![CDATA[Между 1 баней и 8 домом]]></data>
+
+  <data name="ru_panogroup4474_title"><![CDATA[Дом 9]]></data>
+
+  <data name="ru_pano4467_title"><![CDATA[9 дом. Гостиная]]></data>
+  <data name="ru_pano4468_title"><![CDATA[9 дом. Прихожая]]></data>
+  <data name="ru_pano4469_title"><![CDATA[9 дом. Санузел]]></data>
+  <data name="ru_pano4470_title"><![CDATA[9 дом. Спальня 1]]></data>
+  <data name="ru_pano4471_title"><![CDATA[9 дом. Спальня 2]]></data>
+  <data name="ru_pano4472_title"><![CDATA[9 дом. Спальня 3]]></data>
+  <data name="ru_pano4473_title"><![CDATA[9 дом. Терраса]]></data>
+  <data name="ru_pano65_title"><![CDATA[Дом 9]]></data>
+  <data name="ru_pano64_title"><![CDATA[Между домом 8 и 9]]></data>
+
+  <data name="ru_panogroup1776_title"><![CDATA[Баня 1]]></data>
+
+  <data name="ru_pano1749_title"><![CDATA[Баня 1 баня]]></data>
+  <data name="ru_pano1750_title"><![CDATA[Баня 1 гостиная]]></data>
+  <data name="ru_pano1765_title"><![CDATA[Массажный кабинет]]></data>
+  <data name="ru_pano1769_title"><![CDATA[Санузел в 1 бане]]></data>
+  <data name="ru_pano60_title"><![CDATA[Баня 1]]></data>
+  <data name="ru_pano59_title"><![CDATA[Дорога к бане 1]]></data>
+
+  <data name="ru_panogroup1778_title"><![CDATA[Баня 2, река, веранда]]></data>
+
+  <data name="ru_pano1751_title"><![CDATA[Баня 2 баня]]></data>
+  <data name="ru_pano1752_title"><![CDATA[Баня 2 санузел]]></data>
+  <data name="ru_pano1753_title"><![CDATA[Баня 2 чан]]></data>
+  <data name="ru_pano1754_title"><![CDATA[Баня 2]]></data>
+  <data name="ru_pano1759_title"><![CDATA[Веранда 2]]></data>
+  <data name="ru_pano1766_title"><![CDATA[Пирс]]></data>
+  <data name="ru_pano1767_title"><![CDATA[Путь к реке]]></data>
+  <data name="ru_pano1768_title"><![CDATA[Река]]></data>
+  <data name="ru_pano1770_title"><![CDATA[горка]]></data>
+  <data name="ru_pano4386_title"><![CDATA[Веранда 1]]></data>
+  <data name="ru_pano4402_title"><![CDATA[Пирс 4]]></data>
+  <data name="ru_pano56_title"><![CDATA[Дорога к баням 2 и 3]]></data>
+  <data name="ru_pano57_title"><![CDATA[Площадка у бани 2]]></data>
+
+  <data name="ru_panogroup1782_title"><![CDATA[Баня 3]]></data>
+
+  <data name="ru_pano1755_title"><![CDATA[Баня 3 баня]]></data>
+  <data name="ru_pano1756_title"><![CDATA[Баня 3 санузел]]></data>
+  <data name="ru_pano1757_title"><![CDATA[Баня 3 чан]]></data>
+  <data name="ru_pano1758_title"><![CDATA[Баня 3]]></data>
+  <data name="ru_pano58_title"><![CDATA[Дорога к бане 3]]></data>
+
+
+	<data name="ru_spotmap6010_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6011_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6012_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6013_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6014_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6015_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6016_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6017_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6018_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6019_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6020_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6021_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6022_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6023_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6024_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6025_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6026_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6027_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6028_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6029_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6030_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6031_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6032_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6033_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6034_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6035_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6036_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6037_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6038_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6039_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6040_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6041_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6042_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6043_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6044_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6045_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6046_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6047_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6048_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6049_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6050_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6051_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6052_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6053_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6054_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6055_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6056_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6057_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6058_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6059_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6060_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6061_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6062_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6063_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6064_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6065_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6066_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6067_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6068_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6069_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6070_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6071_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6072_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6073_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6074_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6075_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6076_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6077_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6078_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6079_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6080_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6081_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6082_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6083_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6084_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6085_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6086_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6087_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6088_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6089_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6090_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6091_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6092_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6093_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6094_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6095_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6096_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6097_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6098_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6099_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6100_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6101_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6102_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6103_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6104_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6105_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6106_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6107_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6108_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6109_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6110_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6111_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6112_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6113_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6114_tooltip"><![CDATA[]]></data>
+	<data name="ru_spotmap6115_tooltip"><![CDATA[]]></data>
+
+
+
+
+  <data name="ru_controlBar_dockedThumbnailsplayVideoTip"><![CDATA[Play]]></data>
+  <data name="ru_controlBar_dockedThumbnailspauseVideoTip"><![CDATA[Pause]]></data>
+  <data name="ru_controlBar_dockedThumbnailsprevSceneTip"><![CDATA[Previous panorama]]></data>
+  <data name="ru_controlBar_dockedThumbnailsnextSceneTip"><![CDATA[Next panorama]]></data>
+  <data name="ru_controlBar_dockedThumbnailszoomInTip"><![CDATA[Zoom in]]></data>
+  <data name="ru_controlBar_dockedThumbnailszoomOutTip"><![CDATA[Zoom out]]></data>
+  <data name="ru_controlBar_dockedThumbnailsmoveLeftTip"><![CDATA[Move left]]></data>
+  <data name="ru_controlBar_dockedThumbnailsmoveRightTip"><![CDATA[Move right]]></data>
+  <data name="ru_controlBar_dockedThumbnailsmoveUpTip"><![CDATA[Move up]]></data>
+  <data name="ru_controlBar_dockedThumbnailsmoveDownTip"><![CDATA[Move down]]></data>
+  <data name="ru_controlBar_dockedThumbnailsopenFsTip"><![CDATA[Enter fullscreen]]></data>
+  <data name="ru_controlBar_dockedThumbnailscloseFsTip"><![CDATA[Exit fullscreen]]></data>
+  <data name="ru_controlBar_dockedThumbnailsautorotateOnTip"><![CDATA[Start autorotation]]></data>
+  <data name="ru_controlBar_dockedThumbnailsautorotateOffTip"><![CDATA[Stop autorotation]]></data>
+  <data name="ru_controlBar_dockedThumbnailsdisplayHelpTip"><![CDATA[Show help screen]]></data>
+  <data name="ru_controlBar_dockedThumbnailshideHelpTip"><![CDATA[Hide help screen]]></data>
+  <data name="ru_controlBar_dockedThumbnailsdisplayControlsTip"><![CDATA[Show controls]]></data>
+  <data name="ru_controlBar_dockedThumbnailshideControlsTip"><![CDATA[Hide controls]]></data>
+  <data name="ru_controlBar_dockedThumbnailsctrlmodeDragTip"><![CDATA[Change control mode]]></data>
+  <data name="ru_controlBar_dockedThumbnailsctrlmodeMoveTip"><![CDATA[Change control mode]]></data>
+
+
+  <data name="ru_vr_setup_hmd0"><![CDATA[SELECT YOUR HMD]]></data>
+  <data name="ru_vr_setup_advanced"><![CDATA[ADVANCED SETTINGS]]></data>
+  <data name="ru_vr_setup_title"><![CDATA[WEB VR SETTINGS]]></data>
+  <data name="ru_vr_setup_dvn1"><![CDATA[Device:]]></data>
+  <data name="ru_vr_setup_siz1"><![CDATA[Screen size:]]></data>
+  <data name="ru_vr_setup_ipd1"><![CDATA[IPD:]]></data>
+  <data name="ru_vr_setup_hmd1"><![CDATA[HMD:]]></data>
+  <data name="ru_vr_setup_hmd3"><![CDATA[Customize]]></data>
+  <data name="ru_vr_setup_cal"><![CDATA[Calibrate gyroscope]]></data>
+  <data name="ru_vr_setup_sav"><![CDATA[SAVE]]></data>
+  <data name="ru_vr_setup_rst"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_simple"><![CDATA[SIMPLE]]></data>
+  <data name="ru_vr_setup_cls"><![CDATA[CLOSE]]></data>
+  <data name="ru_vr_setup_m31"><![CDATA[HMD SETTINGS]]></data>
+  <data name="ru_vr_setup_fov1"><![CDATA[FOV:]]></data>
+  <data name="ru_vr_setup_dst1"><![CDATA[Distortion:]]></data>
+  <data name="ru_vr_setup_d2tx"><![CDATA[Distortion 2:]]></data>
+  <data name="ru_vr_setup_vig1"><![CDATA[Vignette:]]></data>
+  <data name="ru_vr_setup_cac1"><![CDATA[Chromatic aberration:]]></data>
+  <data name="ru_vr_setup_olp1"><![CDATA[Overlap:]]></data>
+  <data name="ru_vr_setup_m35"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb1"><![CDATA[GYROSCOPE]]></data>
+  <data name="ru_vr_setup_cb2"><![CDATA[Place the device on a flat and[br]stable surface and tab CALIBRATE[br]to correct a gyroscope drifting.]]></data>
+  <data name="ru_vr_setup_cb3"><![CDATA[CALIBRATE]]></data>
+  <data name="ru_vr_setup_cb4"><![CDATA[RESET]]></data>
+  <data name="ru_vr_setup_cb5"><![CDATA[RETURN]]></data>
+  <data name="ru_vr_setup_cb6"><![CDATA[Calibrating...]]></data>
+  <data name="ru_vr_setup_cb7"><![CDATA[Successful calibration]]></data>
+  <data name="ru_vr_setup_cb8"><![CDATA[Calibration failed]]></data>
+  <data name="ru_vr_setup_unavailable"><![CDATA[VR mode[br]is unavailable on your device]]></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</krpano>
